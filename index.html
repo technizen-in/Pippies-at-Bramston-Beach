@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f3eee5">
+<title>Pippies at Bramston Beach | Coastal Holiday Home</title>
+<meta name="description" content="Discover Pippies at Bramston Beach, a holiday home at 44 Evans Road, Bramston Beach, Queensland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --sand:#f4efe5;
+ --cream:#fffdf8;
+ --ink:#263b36;
+ --deep:#173c39;
+ --teal:#397b76;
+ --sea:#79a9a0;
+ --coral:#d77e62;
+ --gold:#c5a46b;
+ --muted:#777e77;
+ --line:#e5ded2;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.13}
+h2{font-size:clamp(35px,5vw,55px)}
+.eyebrow{font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--coral)}
+.section{padding:90px 0}
+.section-heading{max-width:680px;margin-bottom:38px}
+.section-heading h2{margin:12px 0}
+.section-heading p{color:var(--muted)}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;
+ padding:14px 23px;border-radius:3px;font-size:11px;
+ font-weight:800;letter-spacing:1.2px;text-transform:uppercase;transition:.25s
+}
+.btn-teal{background:var(--deep);color:white}
+.btn-coral{background:var(--coral);color:white}
+.btn-outline{border:1px solid #ffffffa0;color:white}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #142d2b20}
+.topbar{background:var(--deep);color:white;padding:8px 0;font-size:11px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:#f3c8ae}
+header{position:sticky;top:0;z-index:30;background:#fffdf8ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:22px;color:var(--teal)}
+.brand-name{font-family:'Playfair Display';font-size:20px;font-weight:700;line-height:1.1}
+.brand-name small{display:block;font:700 8px 'DM Sans';letter-spacing:3px;color:var(--coral);margin-top:6px}
+.nav-links{display:flex;align-items:center;gap:25px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.7px}
+.nav-links a:not(.btn):hover{color:var(--coral)}
+.menu-btn{display:none;background:none;border:0;color:var(--deep);font-size:27px;cursor:pointer}
+
+.hero{min-height:700px;position:relative;display:flex;align-items:center;overflow:hidden;background:#193b38}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.58}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#122e2de8 0%,#173b38b5 48%,#142e2d25 100%)}
+.hero-content{position:relative;z-index:2;color:white;max-width:720px;padding:100px 0}
+.hero .eyebrow{color:#f1c6a8}
+.hero h1{font-size:clamp(56px,8vw,94px);margin:20px 0;letter-spacing:-2px}
+.hero h1 em{font-style:normal;color:#f0bd9d}
+.hero-content p{max-width:510px;color:#f0eee8;font-size:15px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+.hero-caption{margin-top:65px;padding-top:18px;border-top:1px solid #ffffff60;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#eee}
+
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.intro-photos{position:relative;padding:0 35px 30px 0}
+.intro-photos img:first-child{height:430px}
+.intro-photos img:last-child{position:absolute;width:45%;height:190px;right:0;bottom:0;border:9px solid var(--cream)}
+.intro-copy h2{margin:13px 0 20px}
+.intro-copy h2 span{color:var(--coral)}
+.intro-copy p{color:var(--muted);margin-bottom:15px}
+.intro-copy .btn{margin-top:12px}
+
+.story-strip{background:var(--sand);padding:48px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.strip-item{border-left:2px solid var(--coral);padding-left:18px}
+.strip-item h3{font-size:22px;margin-bottom:7px}
+.strip-item p{font-size:12px;color:var(--muted)}
+
+.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.experience-card{background:var(--sand);padding:27px;border:1px solid var(--line)}
+.experience-icon{font-size:27px;margin-bottom:16px}
+.experience-card h3{font-size:22px;margin-bottom:9px}
+.experience-card p{font-size:13px;color:var(--muted)}
+
+.gallery{background:#edf0eb}
+.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:240px 210px 210px;gap:12px}
+.gallery-grid img{height:100%;transition:.3s;filter:saturate(.9)}
+.gallery-grid img:hover{transform:scale(1.012);filter:saturate(1.1)}
+.gallery-grid .tall{grid-row:span 2}
+.gallery-grid .wide{grid-column:span 2}
+.gallery-note{font-size:11px;color:var(--muted);margin-top:14px}
+
+.coastal-feature{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.coastal-feature img{height:450px}
+.coastal-feature h2{margin:12px 0 20px}
+.coastal-feature p{color:var(--muted);margin-bottom:15px}
+.coastal-feature .btn{margin-top:12px}
+
+.enquiry{background:var(--deep);color:white;padding:65px 0}
+.enquiry-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.enquiry h2{max-width:680px}
+.enquiry p{color:#d8e5df;margin-top:12px;font-size:13px}
+.enquiry .btn{background:var(--cream);color:var(--deep);white-space:nowrap}
+
+.contact{background:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.contact h2{margin:12px 0 18px}
+.contact-copy>p{color:var(--muted)}
+.contact-list{display:grid;gap:18px;margin:28px 0}
+.contact-row{display:flex;align-items:center;gap:14px}
+.contact-icon{width:43px;height:43px;background:#fffdf8;border:1px solid var(--line);display:grid;place-items:center;font-size:17px}
+.contact-row strong{display:block;font-size:12px}
+.contact-row small{font-size:12px;color:var(--muted)}
+.contact-row a:hover{color:var(--coral)}
+.map{width:100%;height:400px;border:0}
+
+.promo{margin:80px auto;background:#e9eee4;color:#182017;padding:55px 50px;position:relative;overflow:hidden}
+.promo:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #78866a55;border-radius:50%;right:-70px;top:-110px;box-shadow:0 0 0 25px #78866a0b,0 0 0 50px #78866a08}
+.promo-inner{position:relative;z-index:1;max-width:780px}
+.promo .eyebrow{color:#64754d}
+.promo h2{font-size:clamp(34px,5vw,49px);margin:12px 0}
+.promo h3{font-family:'DM Sans';font-size:17px;margin-bottom:13px}
+.promo p{color:#5e6859;font-size:13px}
+.promo-price{font-size:20px;font-weight:800;margin:20px 0 5px;color:#182017}
+.promo-price span{color:var(--coral)}
+.promo-benefits{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 27px}
+.promo-benefits span{font-size:11px;font-weight:700;background:white;padding:8px 12px}
+.promo-actions{display:flex;gap:11px;flex-wrap:wrap}
+.promo .btn-dark{background:#182017;color:white}
+.promo .btn-orange{background:#d45b3b;color:white}
+.promo .btn-outline{border-color:#182017;color:#182017}
+
+footer{background:#17302f;color:white;padding:48px 0 22px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:35px}
+footer .brand-name{color:white}
+footer p,footer a{color:#c1d0ca;font-size:12px}
+footer h3{font-size:20px;margin-bottom:15px}
+.footer-links{display:grid;gap:9px}
+footer a:hover{color:#f0bd9d}
+.footer-bottom{border-top:1px solid #ffffff25;padding-top:22px;text-align:center;color:#a8bbb2;font-size:11px}
+.footer-bottom a{color:#f0bd9d;text-decoration:underline}
+
+.floating-wa{position:fixed;right:20px;bottom:20px;z-index:40;width:58px;height:58px;border-radius:50%;background:#258b58;color:white;display:grid;place-items:center;font-size:26px;box-shadow:0 8px 25px #0004}
+.popup{position:fixed;inset:0;background:#0d2422d9;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup-card{width:min(480px,100%);background:var(--cream);padding:35px;text-align:center;border-top:4px solid var(--coral);box-shadow:0 25px 80px #0005}
+.popup-logo{font-family:'Playfair Display';font-size:27px;font-weight:700}
+.popup-logo span{color:var(--coral)}
+.popup-card h2{font-size:29px;margin:10px 0 13px}
+.popup-card p{font-size:12px;color:var(--muted);margin-bottom:13px}
+.popup-contact{font-size:12px;font-weight:800;margin:16px 0;line-height:1.8}
+.popup-card .btn{width:100%;margin-top:8px}
+
+@media(max-width:850px){
+ .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:22px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}
+ .nav-links.show{display:flex}
+ .menu-btn{display:block}
+ .hero{min-height:620px}
+ .intro,.coastal-feature,.contact-grid{grid-template-columns:1fr;gap:40px}
+ .intro-photos{max-width:650px}
+ .experience-grid{grid-template-columns:1fr 1fr}
+ .strip-grid{gap:17px}
+ .enquiry-inner{align-items:flex-start;flex-direction:column}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 180px 180px 180px}
+ .gallery-grid .tall{grid-row:span 2}
+ .gallery-grid .wide{grid-column:span 2}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .section{padding:65px 0}
+ .hero{min-height:590px}
+ .hero-content{padding:75px 0}
+ .hero h1{font-size:57px}
+ .hero-caption{margin-top:42px}
+ .intro-photos img:first-child{height:320px}
+ .intro-photos img:last-child{height:140px}
+ .strip-grid,.experience-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-rows:160px 140px 140px 140px;gap:8px}
+ .coastal-feature img{height:320px}
+ .promo{padding:35px 22px;margin:55px auto}
+ .promo-actions .btn{width:100%}
+ .map{height:310px}
+ .footer-grid{grid-template-columns:1fr}
+ .popup-card{padding:27px 22px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>YOUR COASTAL HOLIDAY HOME IN BRAMSTON BEACH</span>
+  <a href="tel:+61427138300">CALL +61 427 138 300</a>
+ </div>
+</div>
+
+<header>
+ <nav class="nav container">
+  <a href="#home" class="brand">
+   <span class="brand-icon">⌂</span>
+   <span class="brand-name">Pippies<small>AT BRAMSTON BEACH</small></span>
+  </a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+   <a href="#home" onclick="closeMenu()">Home</a>
+   <a href="#about" onclick="closeMenu()">About</a>
+   <a href="#experience" onclick="closeMenu()">Experience</a>
+   <a href="#gallery" onclick="closeMenu()">Gallery</a>
+   <a href="#contact" onclick="closeMenu()">Contact</a>
+   <a href="tel:+61427138300" class="btn btn-teal">Enquire Now ↗</a>
+  </div>
+ </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <img class="hero-bg"
+  src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=90"
+  alt="Tropical beach with turquoise water"
+  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=2000&q=85'">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Bramston Beach · Queensland</div>
+   <h1>Escape to<br>the <em>beautiful</em><br>coast.</h1>
+   <p>Welcome to Pippies at Bramston Beach. A holiday-home address in tropical North Queensland, ready to be part of your next coastal getaway.</p>
+   <div class="hero-actions">
+    <a class="btn btn-coral" href="#contact">Enquire About a Stay ↗</a>
+    <a class="btn btn-outline" href="#gallery">Explore the Gallery</a>
+   </div>
+   <div class="hero-caption">Take a breath · Find your pace · Enjoy the coast</div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container intro">
+  <div class="intro-photos">
+   <img
+    src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1100&q=85"
+    alt="Holiday home in a coastal setting"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1100&q=85'">
+   <img
+    src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=85"
+    alt="Ocean waves on a tropical coastline"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=85'">
+  </div>
+  <div class="intro-copy">
+   <div class="eyebrow">Welcome to Pippies</div>
+   <h2>A coastal stay with room to <span>unwind.</span></h2>
+   <p>Located at 44 Evans Road, Pippies at Bramston Beach is a holiday home in the coastal community of Bramston Beach, Queensland.</p>
+   <p>Whether you're planning a break by the coast or exploring accommodation options in the region, get in touch to learn more about the property and availability.</p>
+   <a class="btn btn-teal" href="tel:+61427138300">Contact the Property ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="story-strip">
+ <div class="container strip-grid">
+  <div class="strip-item">
+   <h3>Coastal location</h3>
+   <p>Find Pippies on Evans Road, Bramston Beach.</p>
+  </div>
+  <div class="strip-item">
+   <h3>Holiday-home setting</h3>
+   <p>A place to plan your next Queensland getaway.</p>
+  </div>
+  <div class="strip-item">
+   <h3>Direct enquiries</h3>
+   <p>Speak with the property about your planned stay.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="experience">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">A change of scenery</div>
+   <h2>Make your time away count.</h2>
+   <p>Enjoy the coastal atmosphere and give yourself time to experience the slower side of life.</p>
+  </div>
+  <div class="experience-grid">
+   <article class="experience-card">
+    <div class="experience-icon">🌊</div>
+    <h3>Coastal surroundings</h3>
+    <p>Enjoy the natural character of Bramston Beach and its coastal landscape.</p>
+   </article>
+   <article class="experience-card">
+    <div class="experience-icon">🌴</div>
+    <h3>Tropical Queensland</h3>
+    <p>Discover the scenery and relaxed atmosphere of this part of North Queensland.</p>
+   </article>
+   <article class="experience-card">
+    <div class="experience-icon">☀️</div>
+    <h3>Time to recharge</h3>
+    <p>Take a break from your routine and make space for a change of pace.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section gallery" id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">A little holiday inspiration</div>
+   <h2>Picture your next getaway.</h2>
+   <p>Explore a collection of coastal, tropical and holiday-home inspired photographs.</p>
+  </div>
+
+  <div class="gallery-grid">
+   <img class="tall"
+    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+    alt="Tropical beach and turquoise ocean"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1000&q=85'">
+
+   <img
+    src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=700&q=85"
+    alt="Coastal holiday home"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=85'">
+
+   <img
+    src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=85"
+    alt="Ocean waves"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=85'">
+
+   <img
+    src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=85"
+    alt="Bright holiday accommodation interior"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=85'">
+
+   <img
+    src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=85"
+    alt="Holiday house surrounded by greenery"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=85'">
+
+   <img class="wide"
+    src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=1100&q=85"
+    alt="Beautiful coastline and beach"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85'">
+
+   <img
+    src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=85"
+    alt="Peaceful nature and holiday surroundings"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=85'">
+  </div>
+  <p class="gallery-note">Gallery images are illustrative stock photographs, not verified photographs of Pippies at Bramston Beach or its rooms and facilities.</p>
+ </div>
+</section>
+
+<section class="section">
+ <div class="container coastal-feature">
+  <div>
+   <img
+    src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=85"
+    alt="Gentle ocean waves"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85'">
+  </div>
+  <div>
+   <div class="eyebrow">Plan your visit</div>
+   <h2>Your next coastal chapter starts here.</h2>
+   <p>Thinking about a stay at Pippies? Contact the property to ask about available dates, accommodation details and booking arrangements.</p>
+   <p>For confirmed information about room arrangements, facilities, rates and check-in details, please contact the property directly.</p>
+   <a class="btn btn-coral" href="tel:+61427138300">Call to Enquire ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="enquiry">
+ <div class="container enquiry-inner">
+  <div>
+   <h2>Ready to plan your coastal getaway?</h2>
+   <p>Contact Pippies at Bramston Beach to discuss your accommodation enquiry.</p>
+  </div>
+  <a class="btn" href="tel:+61427138300">GET IN TOUCH ↗</a>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy">
+   <div class="eyebrow">Find Pippies</div>
+   <h2>We'll see you at the coast.</h2>
+   <p>For enquiries about your stay, contact Pippies at Bramston Beach directly.</p>
+   <div class="contact-list">
+    <div class="contact-row">
+     <div class="contact-icon">📍</div>
+     <div><strong>Address</strong><small>44 Evans Rd, Bramston Beach QLD 4871, Australia</small></div>
+    </div>
+    <div class="contact-row">
+     <div class="contact-icon">☎</div>
+     <div><strong>Phone</strong><small><a href="tel:+61427138300">+61 427 138 300</a></small></div>
+    </div>
+   </div>
+   <a class="btn btn-teal" href="https://www.google.com/maps/place/Pippies+at+Bramston+Beach/@-17.3564519,146.024739,289m/data=!3m1!1e3!4m6!3m5!1s0x6978e7afd941d2d1:0x8c434801fa0e85ad!8m2!3d-17.3556926!4d146.0252895!16s%2Fg%2F11sgvsw3f_" target="_blank" rel="noopener">Get Directions ↗</a>
+  </div>
+  <div>
+   <iframe class="map"
+    src="https://www.google.com/maps?q=-17.3556926,146.0252895&output=embed"
+    loading="lazy" allowfullscreen
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Map showing Pippies at Bramston Beach"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="container">
+ <div class="promo">
+  <div class="promo-inner">
+   <div class="eyebrow">Website design by Technizen Solutions</div>
+   <h2>LOVE THIS WEBSITE?</h2>
+   <h3>We Can Build A Similar Or Even Better Website For You.</h3>
+   <p>Give your business a professional online presence with a custom website and a domain like <strong>yourbusiness.com.au</strong>.</p>
+   <div class="promo-price">Single page website starting <span>A$299</span> for the first year.</div>
+   <p><strong>Renewal 60% OFF.</strong></p>
+   <div class="promo-benefits">
+    <span>✓ Your own domain</span>
+    <span>✓ Brand protection</span>
+    <span>✓ 24/7 online presence</span>
+    <span>✓ More enquiries</span>
+    <span>✓ Mobile-friendly design</span>
+    <span>✓ Better online visibility</span>
+    <span>✓ Booking & enquiry management</span>
+    <span>✓ Build customer confidence</span>
+   </div>
+   <div class="promo-actions">
+    <a class="btn btn-dark" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+    <a class="btn btn-orange" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">Get this template</a>
+    <a class="btn btn-outline" href="https://technizen.com.au/promo" target="_blank" rel="noopener">Browse other templates</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <a href="#home" class="brand">
+     <span class="brand-icon" style="color:white;border-color:#d6b88a">⌂</span>
+     <span class="brand-name" style="color:white">Pippies<small>AT BRAMSTON BEACH</small></span>
+    </a>
+    <p style="margin-top:17px;max-width:300px">A holiday-home address in the coastal community of Bramston Beach, Queensland.</p>
+   </div>
+   <div>
+    <h3>Explore</h3>
+    <div class="footer-links">
+     <a href="#home">Home</a>
+     <a href="#about">About</a>
+     <a href="#experience">Experience</a>
+     <a href="#gallery">Gallery</a>
+     <a href="#contact">Contact</a>
+    </div>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <div class="footer-links">
+     <a href="tel:+61427138300">+61 427 138 300</a>
+     <span style="color:#c1d0ca;font-size:12px">44 Evans Rd, Bramston Beach QLD 4871</span>
+    </div>
+   </div>
+  </div>
+
+  <div class="footer-bottom" id="7lbpme">
+
+      This sample website was developed by
+      <a href="https://technizen.in/">Technizen Solutions</a>.
+
+      <br><br>
+
+      Want a website like this for your business?
+      Contact Technizen Solutions.
+
+      <br><br>
+
+      © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="floating-wa" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen Solutions on WhatsApp">✆</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-card">
+  <div class="popup-logo">Technizen <span>Solutions</span></div>
+  <div class="eyebrow" style="margin-top:12px">Website concept preview</div>
+  <h2>Welcome to this sample website.</h2>
+  <p>This website is a sample concept developed by Technizen Solutions. All rights to this sample website design and concept are reserved by Technizen Solutions.</p>
+  <p>Want a professional website for your business? Visit our website or contact our team.</p>
+  <div class="popup-contact">
+   technizen.com.au<br>
+   WhatsApp: +61 3 4236 1236
+  </div>
+  <a class="btn btn-coral" href="https://technizen.com.au/promo" target="_blank" rel="noopener">Explore Website Packages ↗</a>
+  <button class="btn btn-teal" style="width:100%;margin-top:10px;border:0;cursor:pointer" onclick="closePopup()">Continue to Website</button>
+ </div>
+</div>
+
+<script>
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+function closeMenu(){
+ document.getElementById("navLinks").classList.remove("show");
+}
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+</script>
+
+</body>
+</html>
